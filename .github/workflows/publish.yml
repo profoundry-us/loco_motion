@@ -78,7 +78,7 @@ jobs:
       - name: Configure RubyGems credentials (trusted publishing)
         if: env.gem_published != 'true'
         # This action publishes only full-version tags — no @v2 major alias.
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
 
       - name: Build and push gem
         if: env.gem_published != 'true'
